@@ -2,12 +2,17 @@
 based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.12.0...HEAD)
+## [Unreleased](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.12.1...HEAD)
 
-- the toggle's text is now the switch's accessible name, so screen readers announce it
-- clicking the text flips the switch, as with checkbox
-- add --toggle-container-width (default fit-content) and --toggle-container-justify-content
-- update the Toggle docs
+- Img: add --image-object-position and --image-opacity
+- Img: add an onload event
+- Icon: hide the inline SVG from screen readers
+- Icon: add --icon-opacity and --icon-transition
+- expose onload on pui-img
+- defaults match the current rendering, so existing usage is unchanged
+- docs: document the new props and variables
+
+## [0.12.1](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.12.0...0.12.1) - 27 November 2026
 
 ## [0.12.0](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.11.1...0.12.0) - 27 November 2026
 
