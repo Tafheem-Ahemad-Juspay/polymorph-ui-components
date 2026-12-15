@@ -2,15 +2,17 @@
 based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.12.1...HEAD)
+## [Unreleased](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.13.0...HEAD)
 
-- Img: add --image-object-position and --image-opacity
-- Img: add an onload event
-- Icon: hide the inline SVG from screen readers
-- Icon: add --icon-opacity and --icon-transition
-- expose onload on pui-img
+- add ariaPressed for toggle buttons
+- add --button-align-items, --button-text-align and --button-overflow
+- add --button-hover-box-shadow
+- add --button-focus-outline and --button-focus-outline-offset
+- expose ariaPressed on pui-button
 - defaults match the current rendering, so existing usage is unchanged
-- docs: document the new props and variables
+- docs: document the new prop and variables
+
+## [0.13.0](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.12.1...0.13.0) - 14 December 2026
 
 ## [0.12.1](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.12.0...0.12.1) - 27 November 2026
 
