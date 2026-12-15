@@ -2,15 +2,14 @@
 based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.13.0...HEAD)
+## [Unreleased](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.14.0...HEAD)
 
-- add ariaPressed for toggle buttons
-- add --button-align-items, --button-text-align and --button-overflow
-- add --button-hover-box-shadow
-- add --button-focus-outline and --button-focus-outline-offset
-- expose ariaPressed on pui-button
+- add button size, hover colour, disabled colour and divider variables
+- add separate decrement and increment colours
 - defaults match the current rendering, so existing usage is unchanged
-- docs: document the new prop and variables
+- docs: document the new variables
+
+## [0.14.0](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.13.0...0.14.0) - 15 December 2026
 
 ## [0.13.0](https://github.com/sinha-sahil/polymorph-ui-components/compare/0.12.1...0.13.0) - 14 December 2026
 
